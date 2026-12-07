@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدليل المصور — منصة السيرة الذاتية وملف إنجاز المعلم</title>
+<meta name="description" content="جولة مصورة في منصة السيرة الذاتية وملف إنجاز المعلم: القوالب، منشئ السيرة، مساحة ATS، ملف الإنجاز، الخطط الفردية، ومركز المساعدة.">
+<style>
+:root{--gold:#8f6a3a;--gold2:#b58a52;--cream:#faf6ee;--paper:#fff;--ink:#221d15;--mut:#6c6252;--line:#e7ddca;--green:#1f6b4a;--navy:#1e2a46}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Segoe UI","Tahoma",Arial,sans-serif;line-height:1.9}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:auto;padding:26px 20px 70px}
+.hero{background:radial-gradient(1200px 400px at 90% -20%,#ffffff22,transparent),linear-gradient(135deg,#23324f,#3a4a6b 45%,#8f6a3a);color:#fff;border-radius:24px;padding:38px 34px;position:relative;overflow:hidden;box-shadow:0 18px 50px #0003}
+.hero:after{content:"";position:absolute;inset:auto -80px -140px auto;width:340px;height:340px;border-radius:50%;background:#fff1;pointer-events:none}
+.hero .eyebrow{display:inline-block;background:#fff2;border:1px solid #fff4;border-radius:999px;padding:4px 14px;font-size:.8rem;font-weight:800;letter-spacing:.2px}
+.hero h1{margin:14px 0 8px;font-size:clamp(1.7rem,4.4vw,2.8rem);line-height:1.3}
+.hero p{margin:0;max-width:72ch;font-size:1.02rem;opacity:.95}
+.hero .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.hero .chips span{background:#fff2;border:1px solid #fff4;border-radius:999px;padding:5px 13px;font-size:.8rem;font-weight:700}
+.hero .cta{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}
+.hero .cta a{display:inline-flex;gap:8px;align-items:center;text-decoration:none;border-radius:11px;padding:10px 16px;font-weight:800;font-size:.9rem}
+.hero .cta a.p{background:#fff;color:#2b2419}
+.hero .cta a.s{background:#ffffff1a;border:1px solid #fff5;color:#fff}
+.toc{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.toc a{background:#fff;border:1px solid var(--line);color:var(--gold);text-decoration:none;border-radius:999px;padding:7px 14px;font-size:.84rem;font-weight:800}
+.toc a:hover{border-color:var(--gold2);background:#fffdf8}
+section.step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;margin:20px 0;box-shadow:0 3px 14px #00000009;scroll-margin-top:18px}
+.step-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:6px}
+.step-no{width:44px;height:44px;flex:none;border-radius:13px;background:linear-gradient(135deg,#23324f,#8f6a3a);color:#fff;display:grid;place-items:center;font-weight:900;font-size:1.05rem}
+.step-head h2{margin:0;font-size:1.28rem}
+.step-head p{margin:2px 0 0;color:var(--mut);font-size:.9rem}
+figure{margin:16px 0 8px}
+figure .frame{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#f2ede3;box-shadow:0 8px 26px #00000014}
+figure img{width:100%;height:auto}
+figcaption{font-size:.82rem;color:var(--mut);margin-top:7px;display:flex;gap:6px;align-items:center}
+figcaption b{color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:12px}
+.mini{border:1px solid var(--line);border-radius:12px;padding:12px 13px;background:var(--cream)}
+.mini b{display:block;color:var(--gold);margin-bottom:3px;font-size:.92rem}
+.mini p{margin:0;font-size:.84rem;color:var(--mut);line-height:1.75}
+ul.list{margin:10px 0 0;padding-inline-start:20px;font-size:.9rem}
+ul.list li{margin:4px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:8px 0 0}
+.stats div{background:linear-gradient(135deg,#fdfaf3,#f6eddc);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
+.stats b{display:block;font-size:1.5rem;color:var(--gold);line-height:1.2}
+.stats span{font-size:.78rem;color:var(--mut)}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin-top:12px}
+.file{border:1px solid var(--line);border-radius:12px;padding:13px;background:var(--cream);display:flex;gap:11px;align-items:flex-start}
+.file .ico{width:38px;height:38px;flex:none;border-radius:10px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:1.05rem}
+.file b{display:block;font-size:.9rem;direction:ltr;text-align:right;font-family:ui-monospace,Consolas,monospace}
+.file p{margin:1px 0 0;font-size:.82rem;color:var(--mut)}
+.note{border-inline-start:4px solid var(--gold2);background:#b58a5212;border-radius:10px;padding:11px 14px;font-size:.88rem;margin:14px 0}
+.note.warn{border-inline-start-color:#b45309;background:#b4530912}
+.faq{border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:2px 14px;background:var(--cream)}
+.faq summary{cursor:pointer;font-weight:800;padding:8px 0;font-size:.9rem}
+.faq p{margin:0 0 10px;color:var(--mut);font-size:.86rem}
+.badges{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+.badge{background:#8f6a3a10;border:1px solid #8f6a3a2e;color:var(--gold);border-radius:999px;padding:3px 10px;font-size:.76rem;font-weight:800}
+footer{text-align:center;color:var(--mut);font-size:.82rem;margin-top:28px;line-height:1.9}
+footer b{color:var(--gold)}
+@media(max-width:640px){.hero{padding:26px 20px}section.step{padding:17px}figure .frame{border-radius:10px}}
+@media print{
+ body{background:#fff}
+ .wrap{max-width:none;padding:0}
+ .hero{box-shadow:none;border-radius:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .toc,.hero .cta{display:none!important}
+ section.step{box-shadow:none;border-color:#ccc;break-inside:avoid;page-break-inside:avoid}
+ figure{break-inside:avoid}
+ figure .frame{box-shadow:none}
+ figure img{max-height:150mm;object-fit:contain;object-position:top}
+ .mini,.file,.faq,.stats div{background:#fff}
+ a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+ <span class="eyebrow">دليل مرئي — جولة داخل المنصة</span>
+ <h1>منصة السيرة الذاتية وملف إنجاز المعلم</h1>
+ <p>جولة مصورة خطوة بخطوة: من اختيار القالب إلى سيرة ATS جاهزة للتقديم، ثم ملف إنجاز مهني متكامل للمعلم مع الخطط الفردية العلاجية والإثرائية.</p>
+ <div class="chips">
+  <span>58 قالبًا</span><span>7 قوالب ATS</span><span>18 قسم إنجاز</span><span>18 نموذج شاهد</span><span>خطتان فرديتان</span><span>19 لغة</span><span>PDF / Word / JSON</span>
+ </div>
+ <div class="cta">
+  <a class="p" href="ملف-انجاز-المعلم.html">افتح المنصة الآن</a>
+  <a class="s" href="وصف-الموقع-للمتجر.html">وصف المنتج للمتجر</a>
+ </div>
+</header>
+
+<nav class="toc" aria-label="محتويات الدليل">
+ <a href="#s1">1. القوالب</a>
+ <a href="#s2">2. منشئ السيرة</a>
+ <a href="#s3">3. السيرة ATS</a>
+ <a href="#s4">4. ملف الإنجاز</a>
+ <a href="#s5">5. الخطط الفردية</a>
+ <a href="#s6">6. مركز المساعدة</a>
+ <a href="#s7">7. غلاف الملف</a>
+ <a href="#files">محتويات الحزمة</a>
+ <a href="#faq">الأسئلة</a>
+</nav>
+
+<section class="step" id="s1">
+ <div class="step-head">
+  <div class="step-no">1</div>
+  <div>
+   <h2>الواجهة الرئيسية ومعرض القوالب</h2>
+   <p>نقطة البداية: اختر التصميم المناسب من معرض بصري شامل.</p>
+  </div>
+ </div>
+ <figure>
+  <div class="frame"><a href="صور-الدليل/01-الواجهة-الرئيسية.png" target="_blank" rel="noopener"><img src="صور-الدليل/01-الواجهة-الرئيسية.png" alt="الواجهة الرئيسية لمنصة السيرة الذاتية مع معرض القوالب" loading="eager"></a></div>
+  <figcaption><b>لقطة 1:</b> الواجهة الرئيسية — ترحيب، أرقام سريعة، ومدخل مباشر للسيرة وملف الإنجاز وATS.</figcaption>
+ </figure>
+ <p>تبدأ المنصة بشاشة ترحيب تعريفية، ثم معرض قوالب قابل للفلترة والبحث. كل بطاقة تعرض معاينة مصغرة للتصميم، ويمكن اختيار القالب بضغطة واحدة لينتقل بك مباشرة إلى منشئ السيرة.</p>
+ <div class="grid">
+  <div class="mini"><b>58 قالبًا</b><p>50 قالب سيرة ذاتية (7 ATS + 22 مصممًا + 21 إنفوجرافيك) و8 قوالب ملف إنجاز.</p></div>
+  <div class="mini"><b>فلترة وبحث</b><p>تصفية حسب النوع: الكل، سيرة، ATS، إنفوجرافيك، ملف إنجاز — مع بحث فوري بالاسم.</p></div>
+  <div class="mini"><b>معاينة فورية</b><p>كل قالب يظهر بصورته وألوانه قبل الاختيار، دون فقدان أي بيانات سابقة.</p></div>
+  <div class="mini"><b>مصادر ملهمة</b><p>قسم داخل المعرض يوثق المصادر المفتوحة والمراجع التي استُلهم منها التصميم.</p></div>
+ </div>
+</section>
+
+<section class="step" id="s2">
+ <div class="step-head">
+  <div class="step-no">2</div>
+  <div>
+   <h2>منشئ السيرة الذاتية</h2>
+   <p>نموذج شامل ومعاينة حية تتحدث أثناء الكتابة.</p>
+  </div>
+ </div>
+ <figure>
+  <div class="frame"><a href="صور-الدليل/02-منشئ-السيرة.png" target="_blank" rel="noopener"><img src="صور-الدليل/02-منشئ-السيرة.png" alt="منشئ السيرة الذاتية مع معاينة حية لقالب Modern Emerald" loading="lazy"></a></div>
+  <figcaption><b>لقطة 2:</b> منشئ السيرة — حقول البيانات على اليمين ومعاينة A4 حية على اليسار.</figcaption>
+ </figure>
+ <p>أدخل بياناتك مرة واحدة: الاسم والمسمى المستهدف والتواصل والملخص، ثم الخبرات والتعليم والمهارات واللغات والدورات. تظهر النتيجة فورًا في معاينة بحجم A4، وتُحفظ تلقائيًا في متصفحك.</p>
+ <ul class="list">
+  <li><b>الخبرات:</b> مسمى الوظيفة، الجهة، الفترة، والمهام كنقاط في سطر مستقل.</li>
+  <li><b>التعليم:</b> الدرجة والتخصص والمؤسسة والفترة والتقدير والدرجة الرقمية.</li>
+  <li><b>المهارات:</b> مفصولة بفاصلة، مع دعم نسب مثل <bdi dir="ltr">Excel:90</bdi> في القوالب البيانية.</li>
+  <li><b>أدوات الشريط:</b> تبديل القالب، اللون المخصص، ملاءمة الصفحة، الترجمة، والنسخة ثنائية اللغة.</li>
+  <li><b>نسخ جاهزة:</b> نسخة ATS، مختصرة، مفصلة، وتصدير/استيراد JSON Resume.</li>
+  <li><b>لوحة الأوامر:</b> <bdi dir="ltr">Ctrl + K</bdi> للوصول السريع إلى القوالب والأقسام والتصدير واللغات.</li>
+ </ul>
+</section>
+
+<section class="step" id="s3">
+ <div class="step-head">
+  <div class="step-no">3</div>
+  <div>
+   <h2>مساحة السيرة ATS</h2>
+   <p>نسخة مستقلة نظيفة تُبنى من نفس البيانات، مع قياس الجاهزية والتوافق.</p>
+  </div>
+ </div>
+ <figure>
+  <div class="frame"><a href="صور-الدليل/03-السيرة-ATS.png" target="_blank" rel="noopener"><img src="صور-الدليل/03-السيرة-ATS.png" alt="مساحة السيرة ATS مع درجة الجاهزية وقائمة التحقق" loading="lazy"></a></div>
+  <figcaption><b>لقطة 3:</b> مساحة ATS — درجة جاهزية من 100، قائمة تحقق، قالب نصي، وتحليل توافق مع الوظيفة.</figcaption>
+ </figure>
+ <p>هذه المساحة لا تغيّر سيرتك المصممة، بل تبني نسخة نصية أحادية العمود تقرؤها أنظمة تتبع المتقدمين. سبعة قوالب ATS، ودرجة جاهزية محسوبة من 11 نقطة تحقق، وتحليل توافق يعرض الكلمات المفتاحية الموجودة والناقصة بعد لصق إعلان الوظيفة.</p>
+ <div class="grid">
+  <div class="mini"><b>درجة الجاهزية</b><p>مؤشر فوري يوضح ما ينقص: الاسم والمسمى، التواصل، الملخص، الخبرات، التعليم، المهارات، اللغات، وعدم التكرار المفرط.</p></div>
+  <div class="mini"><b>تحليل التوافق</b><p>مقارنة ذكية بين محتوى سيرتك ووصف الوظيفة، دون اختلاق خبرات أو أرقام.</p></div>
+  <div class="mini"><b>نسخ النص</b><p>انسخ النص كما يقرؤه ATS، أو اطبع/احفظ PDF نصيًا نظيفًا.</p></div>
+  <div class="mini"><b>تطبيق اختياري</b><p>يمكن تطبيق قالب ATS على سيرتك الأساسية بضغطة، مع بقاء النسخة المصممة متاحة.</p></div>
+ </div>
+ <div class="note warn">الدرجة استرشادية ولا تضمن اجتياز أي نظام توظيف. املأ الحقول الحقيقية، وطابق الكلمات المفتاحية الصادقة فقط.</div>
+</section>
+
+<section class="step" id="s4">
+ <div class="step-head">
+  <div class="step-no">4</div>
+  <div>
+   <h2>ملف إنجاز المعلم</h2>
+   <p>ملف مهني كامل من 18 قسمًا، بغلاف وفهرس وصفحة سيرة للمعلم.</p>
+  </div>
+ </div>
+ <figure>
+  <div class="frame"><a href="صور-الدليل/04-ملف-الإنجاز.png" target="_blank" rel="noopener"><img src="صور-الدليل/04-ملف-الإنجاز.png" alt="تبويب ملف إنجاز المعلم مع أدوات التخصيص والمعاينة" loading="lazy"></a></div>
+  <figcaption><b>لقطة 4:</b> ملف الإنجاز — بيانات المسمى والجهة، تصميم الغلاف، الخلفية والفاصل، ومعاينة الملف.</figcaption>
+ </figure>
+ <p>فعّل «ملف الإنجاز» واملأ بياناتك الوظيفية، ثم اختر تصميم الغلاف من ثمانية قوالب (رملي، عاجي، موكا، زيتوني، تراكوتا، كحلي، وردي، كاكي). يمكنك إضافة خلفية للصفحات بشفافية قابلة للضبط، وصورة فاصل، وصورة غلاف شخصية أو شعار المدرسة.</p>
+ <div class="grid">
+  <div class="mini"><b>18 قسمًا جاهزًا</b><p>الرؤية والرسالة، الأهداف، الفلسفة، البيانات الوظيفية، الخطة الدراسية، الاستراتيجيات، الأنشطة، التقويم، النتائج، الدورات، التكريمات، المشاركات، التطوير الذاتي، الإنجازات، التقارير، التأمل، الشواهد، والشكر.</p></div>
+  <div class="mini"><b>تنسيق بسيط</b><p>استخدم <bdi dir="ltr">-</bdi> للنقاط، و<bdi dir="ltr">##</bdi> للعناوين الفرعية، و<bdi dir="ltr">|</bdi> لبناء الجداول.</p></div>
+  <div class="mini"><b>صور الشواهد</b><p>حتى 10 صور لكل قسم، تُضغط تلقائيًا وتظهر داخل الصفحة.</p></div>
+  <div class="mini"><b>فهرس تلقائي</b><p>صفحة الفهرس تُبنى آليًا، وصفحة «السيرة الذاتية للمعلم» تُعبأ من بيانات منشئ السيرة.</p></div>
+  <div class="mini"><b>مكتبة الشواهد</b><p>18 نموذجًا جاهزًا في 7 تصنيفات: خطط ودروس، شواهد صفية، أنشطة ومبادرات، تقويم ونتائج، تطوير مهني، تواصل وإرشاد، تقارير إدارية.</p></div>
+  <div class="mini"><b>أقسام مخصصة</b><p>أضف قسمًا بعنوانك الخاص، واحذفه متى شئت، ويظهر في المعاينة والفهرس والتصدير.</p></div>
+ </div>
+</section>
+
+<section class="step" id="s5">
+ <div class="step-head">
+  <div class="step-no">5</div>
+  <div>
+   <h2>الخطط الفردية: علاجية وإثرائية</h2>
+   <p>خطة لكل طالب، تُطبع كصفحة مستقلة وتُضاف تلقائيًا إلى ملف الإنجاز.</p>
+  </div>
+ </div>
+ <figure>
+  <div class="frame"><a href="صور-الدليل/05-الخطة-العلاجية.png" target="_blank" rel="noopener"><img src="صور-الدليل/05-الخطة-العلاجية.png" alt="معاينة خطة علاجية فردية مع نقاط الضعف والخطط والإجراءات والتوقيعات" loading="lazy"></a></div>
+  <figcaption><b>لقطة 5:</b> معاينة الخطة العلاجية — البيانات، نقاط الضعف، الخطط العلاجية، الإجراءات، الملاحظات، والتوقيعات.</figcaption>
+ </figure>
+ <p>من بطاقة «الخطط الفردية» داخل ملف الإنجاز، اختر النوع ثم املأ بيانات الطالب وحدد البنود المناسبة. كل خطة محفوظة تصبح صفحة مستقلة في الملف والفهرس والتصدير، ويمكن تعديلها أو حذفها أو بدء خطة جديدة.</p>
+ <div class="grid">
+  <div class="mini"><b>الخطة العلاجية</b><p>9 نقاط ضعف، 10 خطط علاجية، 3 إجراءات متخذة، نتيجة التحسن، ملاحظات وتوقيعات، وشواهد مصورة.</p></div>
+  <div class="mini"><b>الخطة الإثرائية</b><p>8 جوانب تميز، 7 أساليب تحفيز، 6 مكافآت وإجراءات تشجيعية، مستوى التميز، وشواهد.</p></div>
+  <div class="mini"><b>طباعة مستقلة</b><p>لكل خطة معاينة قابلة للطباعة/PDF وتنزيل Word، إضافة إلى نسختها داخل ملف الإنجاز.</p></div>
+  <div class="mini"><b>توقيعات جاهزة</b><p>المعلم/المعلمة، الموجه الطلابي، ومدير المدرسة — تُعبأ مبدئيًا من بيانات الملف.</p></div>
+ </div>
+</section>
+
+<section class="step" id="s6">
+ <div class="step-head">
+  <div class="step-no">6</div>
+  <div>
+   <h2>مركز المساعدة داخل المنصة</h2>
+   <p>دليل كامل مع بحث فوري وأسئلة شائعة وحلول للمشكلات.</p>
+  </div>
+ </div>
+ <figure>
+  <div class="frame"><a href="صور-الدليل/06-المساعدة.png" target="_blank" rel="noopener"><img src="صور-الدليل/06-المساعدة.png" alt="مركز المساعدة مع البحث السريع وفهرس الأقسام" loading="lazy"></a></div>
+  <figcaption><b>لقطة 6:</b> مركز المساعدة — بحث فوري، فهرس جانبي، بداية سريعة، وشرح لكل تبويب.</figcaption>
+ </figure>
+ <p>تبويب «المساعدة» يشرح المنصة كاملة من داخل المنصة: البداية السريعة، التبويبات الستة، منشئ السيرة، ATS، ملف الإنجاز، الخطط، الذكاء الاصطناعي، الحفظ والتصدير، الخصوصية، الأسئلة الشائعة، حل المشكلات، والاختصارات. ابحث بأي كلمة مثل «ATS» أو «طباعة» أو «خطة» لتُصفّى الأقسام فورًا.</p>
+ <div class="grid">
+  <div class="mini"><b>بحث فوري</b><p>تصفية الأقسام والفهرس أثناء الكتابة، مع عدّاد نتائج.</p></div>
+  <div class="mini"><b>أسئلة شائعة</b><p>إجابات قابلة للطي حول الإنترنت، الحفظ، PDF، الفروق بين السيرة وATS، والجوال.</p></div>
+  <div class="mini"><b>حل المشكلات</b><p>معالجة الطباعة الفارغة، عدم الحفظ، رفع الصور، فشل الترجمة، والذكاء المحلي.</p></div>
+  <div class="mini"><b>روابط جاهزة</b><p>روابط مباشرة إلى وصف المتجر والدليل المصور من داخل المنصة.</p></div>
+ </div>
+</section>
+
+<section class="step" id="s7">
+ <div class="step-head">
+  <div class="step-no">7</div>
+  <div>
+   <h2>غلاف ملف الإنجاز</h2>
+   <p>صفحة غلاف مصممة تُطبع بحجم A4 وتفتتح الملف باحترافية.</p>
+  </div>
+ </div>
+ <figure>
+  <div class="frame"><a href="صور-الدليل/07-غلاف-ملف-الإنجاز.png" target="_blank" rel="noopener"><img src="صور-الدليل/07-غلاف-ملف-الإنجاز.png" alt="غلاف ملف إنجاز المعلم بتصميم العاج الذهبي" loading="lazy"></a></div>
+  <figcaption><b>لقطة 7:</b> غلاف الملف بقالب «العاج الذهبي» — المسمى والجهة والعام الدراسي والمدير والمشرف.</figcaption>
+ </figure>
+ <p>يُبنى الغلاف تلقائيًا من بياناتك، ويظهر ضمن معاينة الملف والطباعة والتصدير. يمكنك تغيير الثيم والألوان والإطار والخلفية، وإضافة صورة شخصية أو شعار المدرسة، مع بقاء بقية الصفحات موحدة التنسيق.</p>
+ <div class="badges">
+  <span class="badge">8 تصاميم غلاف</span><span class="badge">8 ثيمات لونية</span><span class="badge">9 إطارات</span><span class="badge">خلفية قابلة للضبط</span><span class="badge">فاصل صور</span><span class="badge">طباعة A4</span>
+ </div>
+</section>
+
+<section class="step" id="files">
+ <div class="step-head">
+  <div class="step-no">✓</div>
+  <div>
+   <h2>محتويات الحزمة</h2>
+   <p>كل ما تحتاجه للتشغيل والعرض في المتجر.</p>
+  </div>
+ </div>
+ <div class="files">
+  <div class="file"><div class="ico">🌐</div><div><b>ملف-انجاز-المعلم.html</b><p>المنصة الكاملة — افتحه في أي متصفح حديث. لا يحتاج تثبيتًا.</p></div></div>
+  <div class="file"><div class="ico">🖼️</div><div><b>دليل-الموقع-المصور.html</b><p>هذا الدليل المرئي — جولة في كل شاشات المنصة.</p></div></div>
+  <div class="file"><div class="ico">📝</div><div><b>وصف-الموقع-للمتجر.md</b><p>وصف جاهز للنسخ في صفحة المنتج، مع حقول المتجر والوسوم.</p></div></div>
+  <div class="file"><div class="ico">🧾</div><div><b>وصف-الموقع-للمتجر.html</b><p>نسخة منسقة من الوصف مع أزرار نسخ وطباعة/PDF.</p></div></div>
+  <div class="file"><div class="ico">📁</div><div><b>صور-الدليل/</b><p>سبع لقطات عالية الجودة جاهزة لصفحة البيع أو الإعلان.</p></div></div>
+  <div class="file"><div class="ico">💾</div><div><b>نسخة احتياطية</b><p>احتفظ بنسخة من ملفاتك؛ زر «تصدير JSON» ينسخ بياناتك للانتقال بين الأجهزة.</p></div></div>
+ </div>
+ <div class="note">المنصة تعمل محليًا في المتصفح. الخطط والبيانات تُحفظ في التخزين المحلي، لذا صدّر نسخة JSON قبل مسح بيانات المتصفح.</div>
+</section>
+
+<section class="step" id="faq">
+ <div class="step-head">
+  <div class="step-no">؟</div>
+  <div>
+   <h2>أسئلة سريعة</h2>
+   <p>قبل الشراء أو الاستخدام.</p>
+  </div>
+ </div>
+ <details class="faq"><summary>هل يعمل بدون إنترنت؟</summary><p>نعم للتحرير والتصميم والطباعة والتصدير. تحتاج اتصالًا للترجمة أو خدمات الذكاء الخارجية أو تنزيل نموذج الذكاء المحلي أول مرة.</p></details>
+ <details class="faq"><summary>هل أحتاج برنامج Word أو Canva؟</summary><p>لا. التصميم والتحرير والتصدير يتم داخل المتصفح. ملف Word الخاص بملف الإنجاز يُنزَّل جاهزًا عند الحاجة.</p></details>
+ <details class="faq"><summary>كيف أطبع PDF بجودة؟</summary><p>اضغط زر PDF، واختر الوجهة «حفظ كـ PDF»، وحجم A4، وفعّل خلفيات الرسوم، ثم عاين الصفحات قبل الحفظ.</p></details>
+ <details class="faq"><summary>هل تُحفظ الخطط داخل ملف الإنجاز؟</summary><p>نعم، كل خطة محفوظة تظهر كصفحة مستقلة بعد الأقسام، وتُدرج في الفهرس، وتُصدَّر مع HTML وWord وPDF.</p></details>
+ <details class="faq"><summary>هل يمكن استخدام المنصة لأكثر من شخص؟</summary><p>كل متصفح يحتفظ بنسخة واحدة. لإنشاء سيرتين، صدّر الأولى JSON ثم امسح البيانات وابدأ الثانية، أو استخدم متصفحًا آخر.</p></details>
+</section>
+
+<footer>
+ <b>منصة السيرة الذاتية وملف إنجاز المعلم</b><br>
+ مكتبة قلعة التوفير بعفيف — برنامج محمد للبرمجيات<br>
+ جميع المحتويات أصلية، والمصادر الملهمة موثقة داخل معرض القوالب.
+</footer>
+</div>
+</body>
+</html>
