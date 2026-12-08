@@ -289,6 +289,12 @@ header#topbar #status-chip{background:var(--beige-soft);color:var(--mu);margin:0
 @keyframes pulse{50%{opacity:.35}}
 .bar{background:color-mix(in srgb,var(--sf) 94%,transparent)}
 @media(min-width:901px){.bar{top:var(--hh)}#pages{top:calc(var(--hh) + 66px);max-height:calc(100vh - var(--hh) - 80px)}}
+@media(max-width:1200px){
+ header#topbar{gap:10px;padding-inline:14px}
+ header#topbar #workspace-tabs{gap:0}
+ header#topbar #workspace-tabs button{padding:8px 9px;font-size:.86rem}
+ header#topbar #status-chip{display:none}
+}
 @media(max-width:900px){
  header#topbar{position:relative;flex-wrap:wrap;gap:10px}
  header#topbar #workspace-tabs{order:3;flex-basis:100%;justify-content:flex-start;overflow-x:auto;padding-bottom:2px}
@@ -632,6 +638,47 @@ body[data-tab=ats] #tpl,body[data-tab=ats] #acc,body[data-tab=ats] #accl,body[da
  .help-sec{box-shadow:none;border-color:#ccc;break-inside:auto}
  body[data-tab=help] #pages,body[data-tab=help] #form,body[data-tab=help] #ats-panel{display:none!important}
 }
+
+/* ===== Live footer counters ===== */
+#ft{padding:8px 18px 26px;text-align:center}
+.impact{max-width:1080px;margin:26px auto 18px;border-radius:24px;border:1px solid #ffffff14;background:linear-gradient(135deg,#1b2436 0%,#26334d 52%,#3b3222 100%);color:#fff;text-align:start;position:relative;overflow:hidden;box-shadow:0 24px 60px #1b243622;opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.impact.in{opacity:1;transform:none}
+.impact:before{content:"";position:absolute;inset:-120px -80px auto auto;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,#e7c98f2e,transparent 65%);pointer-events:none}
+.impact:after{content:"";position:absolute;inset:auto -40px -120px auto;width:280px;height:280px;border-radius:50%;background:#ffffff08;pointer-events:none}
+.impact-inner{position:relative;z-index:1;padding:22px 26px 20px}
+.impact-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap;margin-bottom:18px}
+.impact-kicker{display:inline-flex;align-items:center;gap:7px;font-size:.72rem;font-weight:800;letter-spacing:.3px;color:#e7c98f;background:#e7c98f14;border:1px solid #e7c98f2e;border-radius:999px;padding:4px 11px}
+.live-dot{width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 0 0 #34d39988;animation:livePulse 2s infinite}
+@keyframes livePulse{0%{box-shadow:0 0 0 0 #34d39988}70%{box-shadow:0 0 0 7px #34d39900}100%{box-shadow:0 0 0 0 #34d39900}}
+.impact-head h2{margin:9px 0 3px;font-size:1.12rem;color:#fff}
+.impact-head p{margin:0;font-size:.8rem;color:#ffffff9c;max-width:62ch;line-height:1.75}
+.impact-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.impact-tools span{font-size:.72rem;color:#ffffff80;background:#ffffff0a;border:1px solid #ffffff12;border-radius:999px;padding:4px 10px}
+.impact-tools button{border:1px solid #ffffff22;background:#ffffff0d;color:#f3ddb0;border-radius:9px;padding:6px 12px;font-size:.76rem;font-weight:800}
+.impact-tools button:hover{background:#ffffff17;border-color:#e7c98f55}
+.impact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.impact-card{position:relative;border:1px solid #ffffff17;background:linear-gradient(160deg,#ffffff0e,#ffffff04);border-radius:16px;padding:15px 16px;overflow:hidden;min-width:0;transition:border-color .2s,background .2s}
+.impact-card:hover{border-color:#e7c98f55;background:linear-gradient(160deg,#ffffff16,#ffffff07)}
+.impact-card:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,#e7c98f,transparent);opacity:.45}
+.impact-ico{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:#e7c98f18;border:1px solid #e7c98f33;color:#f2d7a4;margin-bottom:10px}
+.impact-ico svg{width:19px;height:19px}
+.impact-num{font-size:clamp(1.75rem,3.4vw,2.35rem);font-weight:900;line-height:1.1;letter-spacing:-.5px;display:flex;align-items:baseline;gap:6px;font-variant-numeric:tabular-nums}
+.impact-num small{font-size:.72rem;font-weight:800;color:#e7c98f;letter-spacing:.3px}
+.impact-label{font-weight:800;font-size:.88rem;margin-top:3px}
+.impact-sub{font-size:.73rem;color:#ffffff8a;line-height:1.65;margin-top:1px}
+#ft-copy{max-width:1080px;margin:0 auto;color:var(--mu);font-size:.8rem;line-height:1.8}
+@media(max-width:760px){
+ .impact-inner{padding:18px 16px}
+ .impact-grid{grid-template-columns:1fr;gap:9px}
+ .impact-card{display:grid;grid-template-columns:42px 1fr;grid-template-areas:"ico num" "ico label" "ico sub";column-gap:12px;align-items:center;padding:13px 14px}
+ .impact-ico{grid-area:ico;margin:0}
+ .impact-num{grid-area:num}
+ .impact-label{grid-area:label;margin:0}
+ .impact-sub{grid-area:sub}
+ .impact-head{margin-bottom:12px}
+}
+@media(prefers-reduced-motion:reduce){.impact{transition:none}.live-dot{animation:none}}
+@media print{.impact{display:none!important}}
 </style>
 </head>
 <body>
@@ -871,12 +918,14 @@ body[data-tab=ats] #tpl,body[data-tab=ats] #acc,body[data-tab=ats] #accl,body[da
       <li>لا تُرسل أي نصوص إلى الخارج إلا عند استخدام الترجمة أو الذكاء الخارجي وموافقتك الصريحة.</li>
       <li>استخدام المتصفح في وضع التصفح المتخفي قد يمنع الحفظ الدائم؛ استخدم نافذة عادية واحفظ نسخة JSON.</li>
       <li>عند العمل على جهاز مشترك، امسح البيانات بعد الانتهاء من تبويب «سيرتي المحفوظة» أو إعدادات المتصفح.</li>
+      <li>عدّاد الأرقام أسفل الصفحة يرسل طلب عدّ واحدًا فقط إلى خدمة عدّ مجانية عند الزيارة أو أول استخدام للسيرة أو ملف الإنجاز، دون إرسال أي اسم أو بريد أو محتوى. وعند تعذّر الاتصال تُعرض أرقام هذا الجهاز.</li>
      </ul>
     </section>
 
     <section class="help-sec" id="help-faq">
      <h3><i>10</i> الأسئلة الشائعة</h3>
      <details class="help-faq"><summary>هل أحتاج إلى إنترنت لاستخدام المنصة؟</summary><p>لا للتحرير والتصميم والطباعة؛ كل شيء يعمل محليًا. تحتاج اتصالًا للترجمة، أو خدمات الذكاء الخارجية، أو تنزيل نموذج الذكاء المحلي أول مرة.</p></details>
+     <details class="help-faq"><summary>كيف تُحتسب أرقام العدّاد أسفل الصفحة؟</summary><p>عند نشر المنصة على الويب تُحتسب الزيارة مرة واحدة كل 6 ساعات لكل متصفح، ويُحتسب مستخدم السيرة عند أول حفظ لمحتوى سيرة، ومستخدم ملف الإنجاز عند أول حفظ لمحتوى الملف. تُرسل خدمة العدّ أرقامًا مجمعة فقط دون أي بيانات شخصية، وعند تعذّر الاتصال تظهر أرقام هذا الجهاز.</p></details>
      <details class="help-faq"><summary>أين تُحفظ بياناتي؟ وهل أستطيع نقلها لجهاز آخر؟</summary><p>في التخزين المحلي للمتصفح. للنقل: «تصدير JSON» من شريط السيرة، ثم «استيراد JSON» على الجهاز الآخر. ملف الإنجاز والخطط محفوظة داخل نفس البيانات.</p></details>
      <details class="help-faq"><summary>كيف أحصل على ملف PDF بجودة عالية؟</summary><p>اضغط زر PDF، واختر في نافذة الطباعة: الوجهة «حفظ كـ PDF»، الحجم A4، الهوامش مناسبة، وفعّل خلفيات الرسوم. عاين الصفحات قبل الحفظ.</p></details>
      <details class="help-faq"><summary>ما الفرق بين سيرتي الأساسية و«السيرة ATS»؟</summary><p>سيرتك الأساسية هي النسخة المصممة (ألوان/صور/أعمدة) للمشاركة والطباعة. السيرة ATS نسخة نصية مستقلة أحادية العمود تُبنى من نفس البيانات، لتقديمها في المواقع الإلكترونية.</p></details>
@@ -915,6 +964,7 @@ body[data-tab=ats] #tpl,body[data-tab=ats] #acc,body[data-tab=ats] #accl,body[da
       <a href="وصف-الموقع-للمتجر.md" target="_blank" rel="noopener">📝 وصف المتجر (نص قابل للنسخ)</a>
       <a href="وصف-الموقع-للمتجر.html" target="_blank" rel="noopener">🧾 وصف المتجر (منسق للطباعة)</a>
       <a href="دليل-الموقع-المصور.html" target="_blank" rel="noopener">🖼️ الدليل المصور (HTML)</a>
+      <a href="دليل-الموقع-المصور.pdf" target="_blank" rel="noopener">📄 الدليل المصور (PDF)</a>
      </div>
      <p class="hint" style="margin-top:10px">تلميح للعرض في المتجر: استخدم لقطة الواجهة الرئيسية كصورة غلاف، ثم لقطات لمعرض القوالب، ومنشئ السيرة، ومساحة ATS، وملف الإنجاز، والخطط الفردية. الدليل المصور يحتوي لقطات جاهزة بنفس الترتيب.</p>
      <div class="help-note">هذه المنصة أداة محلية تعمل في المتصفح. راجع سياسة الترخيص والاستخدام قبل إعادة البيع أو النشر، واحتفظ بنسخة احتياطية من ملفاتك.</div>
@@ -927,7 +977,44 @@ body[data-tab=ats] #tpl,body[data-tab=ats] #acc,body[data-tab=ats] #accl,body[da
  <section id="form"></section>
  <section id="pages"><div id="cv" class="paper t-ats"></div><div id="cv2" class="paper t-ats" hidden></div><div id="ats-cv" class="paper t-ats" hidden></div><div id="teacher-pages" hidden></div></section>
 </main>
-<footer id="ft"></footer>
+<footer id="ft">
+ <section class="impact" id="impact" aria-label="إحصاءات استخدام المنصة">
+  <div class="impact-inner">
+   <div class="impact-head">
+    <div>
+     <span class="impact-kicker"><span class="live-dot" aria-hidden="true"></span> أرقام مباشرة</span>
+     <h2>لوحة الأثر — المنصة في أرقام</h2>
+     <p>عدّاد حي لعدد الزوار ومستخدمي منشئ السيرة وملف الإنجاز. تتحدّث الأرقام تلقائيًا عند توفر الاتصال، وتُعرض أرقام هذا الجهاز عند انقطاعه.</p>
+    </div>
+    <div class="impact-tools">
+     <span id="stats-source" role="status">جارٍ الاتصال…</span>
+     <button type="button" id="stats-refresh" title="تحديث الأرقام الآن">↻ تحديث</button>
+    </div>
+   </div>
+   <div class="impact-grid">
+    <article class="impact-card">
+     <div class="impact-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="2.8"/></svg></div>
+     <div class="impact-num"><span data-stat="visitors">0</span><small>زائر</small></div>
+     <div class="impact-label">عدد الزوار</div>
+     <div class="impact-sub">زيارات المنصة من مختلف الأجهزة</div>
+    </article>
+    <article class="impact-card">
+     <div class="impact-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
+     <div class="impact-num"><span data-stat="cv">0</span><small>مستخدم</small></div>
+     <div class="impact-label">مستخدمو السيرة الذاتية</div>
+     <div class="impact-sub">من بدأ أو أكمل إنشاء سيرته الذاتية</div>
+    </article>
+    <article class="impact-card">
+     <div class="impact-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H9l2 2h7.5A2.5 2.5 0 0 1 21 9.5v8A2.5 2.5 0 0 1 18.5 20h-13A2.5 2.5 0 0 1 3 17.5Z"/><path d="M3 10h18"/></svg></div>
+     <div class="impact-num"><span data-stat="portfolio">0</span><small>مستخدم</small></div>
+     <div class="impact-label">مستخدمو ملف الإنجاز</div>
+     <div class="impact-sub">من فعّل ملف إنجاز المعلم وأضاف محتواه</div>
+    </article>
+   </div>
+  </div>
+ </section>
+ <div id="ft-copy"></div>
+</footer>
 <div id="mobile-bar"><button id="m-pdf" class="p">PDF</button><button id="m-word">Word</button><button id="m-tr"></button><button id="m-theme"></button></div>
 <div id="cmd-panel" hidden><div id="cmd" role="dialog" aria-label="commands"><input id="cmd-input" aria-label="search" autocomplete="off"><ul id="cmd-list"></ul><div id="cmd-hint">↑↓ · Enter · Esc</div></div></div>
 <div id="paste-modal" class="mdl" hidden style="display:none!important"><div class="box"><h2 id="paste-title" style="margin-top:0"></h2><p id="paste-desc" style="font-size:.85rem;color:var(--mu)"></p><input type="file" id="paste-file" accept=".docx,.txt,.md,text/plain"><textarea id="paste-text" style="margin-top:8px"></textarea><div style="display:flex;gap:8px;margin-top:10px"><button class="p" id="paste-do"></button><button id="paste-cancel"></button></div></div></div>
@@ -1128,7 +1215,7 @@ const UL=()=>D.lang==="en"||D.lang==="ar"?D.lang:(D.ui||"ar");
 const $=id=>document.getElementById(id),t=k=>(UL()==="en"&&T.enAI[k])?T.enAI[k]:T[UL()][k];
 const isMobile=()=>matchMedia("(max-width:760px)").matches;
 function h(tag,props,...kids){const e=document.createElement(tag);for(const k in props||{}){if(k==="class")e.className=props[k];else if(k.startsWith("on"))e.addEventListener(k.slice(2),props[k]);else e.setAttribute(k,props[k])}kids.flat(Infinity).forEach(c=>{if(c!=null&&c!==false)e.append(c)});return e}
-function save(silent){try{localStorage.setItem(KEY,JSON.stringify(D));$("st").textContent=t("saved");setStatus("ok")}catch(e){$("st").textContent="!";setStatus("err")}if(!silent){markDirty();snapSoon()}}
+function save(silent){try{localStorage.setItem(KEY,JSON.stringify(D));$("st").textContent=t("saved");setStatus("ok")}catch(e){$("st").textContent="!";setStatus("err")}if(!silent){markDirty();snapSoon()}try{window.SiteStats&&window.SiteStats.track()}catch(e){}}
 const safeUrl=u=>/^https?:\/\/[^\s<>"']+$/i.test(u||"")?u:"";
 function field(label,val,fn,area,at){const i=h(area?"textarea":"input",Object.assign({type:"text"},at||{}));i.value=val||"";i.addEventListener("input",()=>{fn(i.value);save();renderCVDebounced()});const id="f"+Math.random().toString(36).slice(2);i.id=id;return h("div",{},h("label",{for:id},label),i)}
 function list(key,mk,fields){const c=h("div",{});D[key].forEach((it,ix)=>{c.append(h("div",{class:"item"},fields.map(([f,l,a])=>field(t(l),it[f],v=>it[f]=v,a)),h("button",{onclick:()=>{D[key].splice(ix,1);save();buildForm();renderCV()}},t("del"))))});c.append(h("button",{onclick:()=>{D[key].push(mk);save();buildForm();renderCV()}},t("add")));return c}
@@ -1347,7 +1434,7 @@ function ui(){if(D.lang==="ar"||D.lang==="en")D.ui=D.lang;document.documentEleme
 $("lang").textContent=LN[D.alt?D.alt.lang:(D.lang==="ar"?"en":"ar")][1];$("tl").options[0].textContent=L("ترجمة إلى لغة أخرى…","Translate into another language…");$("tr").textContent=L("ترجمة السيرة للّغة الأخرى","Translate CV to the other language");$("bi").textContent=L("ثنائي اللغة (النسخة + ترجمتها)","Bilingual (CV + translation)");$("bi").className=bm()?"p":"";$("fitl").textContent=L("ملاءمة A4 تلقائيًا","Auto-fit A4");$("accl").textContent=L("اللون","Color");$("acc").value=D.accent||"#4F46E5";
 $("bim").replaceChildren(...[["one",L("صفحة واحدة جنبًا إلى جنب","One page, side by side")],["two",L("صفحتان (الأصل ثم الترجمة)","Two pages (original, then translation)")]].map(([v,l])=>h("option",{value:v},l)));$("bim").value=D.bim;$("fit").checked=!!D.fit;$("pdf").textContent=t("pdf");$("cmd-open").textContent="⌘ "+L("أوامر","Commands");$("paste-import").textContent=L("استيراد من نص / Word","Import text / Word");$("atsview").textContent=L("مساحة ATS","ATS workspace");$("variants-btn").textContent=L("نسخ جاهزة ▾","Presets ▾");$("undo").title=L("تراجع","Undo");$("redo").title=L("إعادة","Redo");$("m-tr").textContent=L("ترجمة","Translate");
 document.querySelectorAll("#variants-menu [data-v]").forEach(b=>b.textContent=VL[b.dataset.v]());$("paste-title").textContent=L("استيراد سيرة موجودة","Import an existing CV");$("paste-desc").textContent=L("اختر ملف Word (.docx) أو نصًا، أو الصق النص هنا. نستخرج الاسم والبريد والجوال والأقسام لتراجعها بعد ذلك.","Pick a Word (.docx) or text file, or paste text. We extract name, email, phone and sections for you to review.");$("paste-do").textContent=L("استخراج وتعبئة","Extract and fill");$("paste-cancel").textContent=L("إلغاء","Cancel");$("ats-title").textContent=L("ما يراه نظام ATS","What the ATS sees");$("ats-close").textContent=L("إغلاق","Close");applyTheme();updateHistBtns();$("word").textContent=t("word");$("exp").textContent=t("exp");$("imp").textContent=t("imp");$("clr").textContent=t("clr");$("tpl").value=D.tpl;
-$("ft").textContent="© "+new Date().getFullYear()+" محمد عبد الحميد حسن — مكتبة قلعة التوفير بعفيف · برنامج محمد للبرمجيات — جميع الحقوق محفوظة";
+$("ft-copy").textContent="© "+new Date().getFullYear()+" محمد عبد الحميد حسن — مكتبة قلعة التوفير بعفيف · برنامج محمد للبرمجيات — جميع الحقوق محفوظة";
 document.title=UL()==="ar"?"مكتبة قلعة التوفير بعفيف — منشئ السيرة الذاتية | برنامج محمد للبرمجيات":"Qal'at Al-Tawfeer Library, Afif — CV Builder";buildForm();renderCV()}
 $("lang").onclick=async()=>{const to=D.alt?D.alt.lang:(D.lang==="ar"?"en":"ar");
  if(D.alt){swap();save();ui();return}
@@ -2652,7 +2739,101 @@ $("hero-start").onclick=()=>gotoTab("cv");
 $("hero-ats").onclick=()=>gotoTab("ats");
 $("hero-teacher").onclick=()=>gotoTab("teacher");
 
-ui();snap();renderGallery();applyWorkspaceTab();LocalAI.init();
+/* ===== Professional live counters (footer) ===== */
+const SiteStats=(()=>{
+ const LKEY="qalat_stats_v1",FKEY="qalat_stats_flags_v1";
+ const API="https://abacus.jasoncameron.dev",NS="qalat-altawfeer-afif";
+ const KEYS={visitors:"v1-visitors",cv:"v1-cv-users",portfolio:"v1-portfolio-users"};
+ const fmt=new Intl.NumberFormat("en-US");
+ const read=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v&&typeof v==="object"?v:d}catch(e){return d}};
+ const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+ let local=read(LKEY,{visitors:0,cv:0,portfolio:0});
+ let flags=read(FKEY,{cv:false,portfolio:false});
+ const shown={visitors:0,cv:0,portfolio:0};
+ let booted=false;
+ const el=k=>document.querySelector('[data-stat="'+k+'"]');
+ function draw(k,val,anim){
+  const n=el(k);if(!n)return;
+  const to=Math.max(0,Number(val)||0);
+  if(!anim||matchMedia("(prefers-reduced-motion:reduce)").matches){n.textContent=fmt.format(to);shown[k]=to;return}
+  const from=shown[k]||0;
+  if(to<=from){n.textContent=fmt.format(to);shown[k]=to;return}
+  const t0=performance.now(),dur=900;
+  const step=t=>{
+   const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3),v=Math.round(from+(to-from)*e);
+   n.textContent=fmt.format(v);
+   if(p<1)requestAnimationFrame(step);else shown[k]=to;
+  };
+  requestAnimationFrame(step);
+ }
+ function source(txt){const s=document.getElementById("stats-source");if(s)s.textContent=txt}
+ async function hit(k){
+  const r=await fetch(API+"/hit/"+NS+"/"+KEYS[k],{cache:"no-store"});
+  if(!r.ok)throw new Error("hit");
+  const j=await r.json();
+  if(typeof j.value!=="number")throw new Error("bad");
+  return j.value;
+ }
+ async function get(k){
+  const r=await fetch(API+"/get/"+NS+"/"+KEYS[k],{cache:"no-store"});
+  if(r.status===404)return 0;
+  if(!r.ok)throw new Error("get");
+  const j=await r.json();
+  return typeof j.value==="number"?j.value:0;
+ }
+ function localBump(k){local[k]=(Number(local[k])||0)+1;write(LKEY,local);return local[k]}
+ async function pageHit(k){
+  const v=localBump(k);
+  draw(k,v,true);
+  try{const g=await hit(k);draw(k,g,true);source("إحصاء مباشر · محدّث الآن")}
+  catch(e){source("إحصاء محلي (بدون اتصال)")}
+ }
+ async function refresh(inc){
+  const out={};
+  let ok=false;
+  await Promise.all(["visitors","cv","portfolio"].map(async k=>{
+   try{out[k]=inc&&inc[k]?await hit(k):await get(k);ok=true}
+   catch(e){out[k]=Number(local[k])||0}
+  }));
+  ["visitors","cv","portfolio"].forEach(k=>draw(k,out[k],true));
+  source(ok?"إحصاء مباشر · محدّث الآن":"إحصاء محلي (بدون اتصال)");
+  return out;
+ }
+ function track(){
+  try{
+   if(hasContent()&&!flags.cv){flags.cv=true;write(FKEY,flags);pageHit("cv")}
+   const T=D.teacher||{};
+   const hasSec=Object.values(T.sections||{}).some(v=>typeof v==="string"&&v.trim());
+   const hasPlans=["remedial","enrichment"].some(k=>Array.isArray(T.plans&&T.plans[k])&&T.plans[k].length);
+   if(T.enabled&&(hasSec||hasPlans||(T.custom||[]).length)&&!flags.portfolio){flags.portfolio=true;write(FKEY,flags);pageHit("portfolio")}
+  }catch(e){}
+ }
+ function init(){
+  if(booted)return;booted=true;
+  const canCount=location.protocol==="http:"||location.protocol==="https:";
+  const last=Number(local.lastVisit)||0;
+  const fresh=canCount&&(!last||(Date.now()-last>6*60*60*1000));
+  if(fresh){local.lastVisit=Date.now();write(LKEY,local);localBump("visitors")}
+  else if(!canCount)local.visitors=Math.max(1,Number(local.visitors)||0);
+  ["visitors","cv","portfolio"].forEach(k=>draw(k,Number(local[k])||0,false));
+  const box=document.getElementById("impact");
+  if(box){
+   if("IntersectionObserver" in window){
+    const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.disconnect()}})},{threshold:.12});
+    io.observe(box);
+   }else box.classList.add("in");
+   setTimeout(()=>box&&box.classList.add("in"),1800);
+  }
+  refresh({visitors:fresh});
+  const rb=document.getElementById("stats-refresh");
+  if(rb)rb.addEventListener("click",()=>{source("جارٍ التحديث…");refresh()});
+  track();
+ }
+ return {init,track,refresh};
+})();
+window.SiteStats=SiteStats;
+
+ui();snap();renderGallery();applyWorkspaceTab();SiteStats.init();LocalAI.init();
 </script>
 
 </body>
