@@ -762,6 +762,56 @@ body[data-tab=ats] #tpl,body[data-tab=ats] #acc,body[data-tab=ats] #accl,body[da
 .src-legal b{color:var(--tx)}
 @media(max-width:760px){.src-grid{grid-template-columns:1fr}.sources-hero{padding:20px}}
 body[data-tab=sources] #pages,body[data-tab=sources] #form,body[data-tab=sources] #ats-panel,body[data-tab=evidence] #pages,body[data-tab=evidence] #form,body[data-tab=evidence] #ats-panel{display:none!important}
+
+/* ===== Evidence / reports generator tab ===== */
+#evidence-panel{grid-column:1/-1}
+.evd-wrap{max-width:1180px}
+.evd-hero{background:var(--sf);border:1px solid var(--bd);border-radius:20px;padding:24px 26px;margin-bottom:14px}
+.evd-hero .eyebrow{display:inline-block;font-size:.68rem;font-weight:900;letter-spacing:.5px;color:#8a6d2f;background:#fbf6e9;border:1px solid #e6d9b8;border-radius:999px;padding:3px 10px}
+.evd-hero h2{margin:8px 0 6px;font-size:1.5rem;color:var(--tx)}
+.evd-hero p{margin:0;color:var(--mu);line-height:1.9;font-size:.9rem;max-width:88ch}
+.evd-hero .evd-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.evd-hero .evd-chips span{font-size:.68rem;font-weight:800;color:#1f5f46;background:#eef6f1;border:1px solid #d6e9de;border-radius:999px;padding:3px 9px}
+.evd-tpl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:9px;margin-bottom:14px}
+.evd-tpl{display:flex;flex-direction:column;gap:3px;text-align:right;background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:11px 12px;cursor:pointer;line-height:1.5}
+.evd-tpl i{font-style:normal;font-size:1.05rem}
+.evd-tpl b{font-size:.86rem;color:var(--tx)}
+.evd-tpl span{font-size:.7rem;color:var(--mu)}
+.evd-tpl.on{border-color:#b08a3e;box-shadow:0 0 0 2px #b08a3e33;background:#fffdf6}
+.evd-work{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:14px;align-items:start}
+.evd-card{background:var(--sf);border:1px solid var(--bd);border-radius:18px;padding:16px}
+.evd-card h3{margin:0 0 4px;font-size:1rem;color:var(--ac)}
+.evd-card .evd-sub{margin:0 0 10px;font-size:.76rem;color:var(--mu);line-height:1.7}
+.evd-fields{display:grid;grid-template-columns:1fr 1fr;gap:7px 9px}
+.evd-fields .full{grid-column:1/-1}
+.evd-fields label{margin:0 0 2px;font-size:.73rem;font-weight:700}
+.evd-fields input,.evd-fields textarea{padding:7px 9px;font-size:.84rem}
+.evd-fields textarea{min-height:64px}
+.evd-group-title{display:flex;align-items:center;gap:7px;margin:14px 0 7px;font-size:.82rem;font-weight:900;color:#1f5f46}
+.evd-group-title:after{content:"";flex:1;height:1px;background:var(--bd)}
+.evd-add-list{display:flex;flex-direction:column;gap:8px}
+.evd-add{border:1px solid var(--bd);border-radius:12px;padding:9px;background:var(--bg)}
+.evd-add-head{display:flex;align-items:center;gap:6px;margin-bottom:5px}
+.evd-add-head b{flex:1;font-size:.74rem;color:var(--mu)}
+.evd-add-head button{font-size:.68rem;padding:2px 8px;border-radius:8px}
+.evd-add input,.evd-add textarea{font-size:.8rem;padding:6px 8px;margin-bottom:5px}
+.evd-add textarea{min-height:56px}
+.evd-photo-row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.evd-photo-row img{width:46px;height:46px;object-fit:cover;border-radius:9px;border:1px solid var(--bd)}
+.evd-photo-row label{font-size:.7rem;color:var(--ac);font-weight:800;border:1px dashed #b9c9c0;border-radius:9px;padding:4px 9px;cursor:pointer;margin:0}
+.evd-photo-row input[type=file]{display:none}
+.evd-photo-row button{font-size:.66rem;padding:3px 7px}
+.evd-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.evd-actions button{font-size:.78rem}
+.evd-preview-card{padding:12px}
+.evd-preview-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.evd-preview-bar b{font-size:.86rem;color:var(--tx)}
+.evd-preview-bar span{font-size:.69rem;color:var(--mu)}
+.evd-frame-box{position:relative;width:100%;overflow:hidden;background:#e9e4d8;border:1px solid var(--bd);border-radius:12px;min-height:320px}
+#evd-frame{position:absolute;top:0;left:50%;border:0;background:transparent;transform-origin:top center}
+.evd-privacy{margin:10px 0 0;font-size:.71rem;color:var(--mu);line-height:1.7}
+@media(max-width:980px){.evd-work{grid-template-columns:1fr}.evd-tpl-grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}}
+@media(max-width:520px){.evd-hero{padding:18px}.evd-fields{grid-template-columns:1fr}.evd-fields .full{grid-column:auto}}
 .prof-box{max-width:620px!important;max-height:92vh;overflow:auto}
 .prof-list{display:flex;flex-direction:column;gap:8px;margin:12px 0}
 .prof-row{display:flex;align-items:center;gap:10px;border:1px solid var(--bd);border-radius:12px;padding:10px 12px;background:var(--bg)}
@@ -881,7 +931,7 @@ body[data-tab=sources] #pages,body[data-tab=sources] #form,body[data-tab=sources
 <main>
  <section id="ats-panel" hidden></section>
  <section id="evidence-panel" hidden>
-  <div class="sources-wrap" id="evidence-mount"></div>
+  <div class="sources-wrap evd-wrap" id="evidence-mount"></div>
  </section>
  <section id="help-panel" hidden aria-labelledby="help-title">
   <div class="help-hero">
@@ -938,8 +988,8 @@ body[data-tab=sources] #pages,body[data-tab=sources] #form,body[data-tab=sources
      <div class="help-cards">
       <div class="help-card"><b>الصفحة الرئيسية</b><p>شاشة الترحيب ومعرض بصري لكل التصاميم: 50 قالب سيرة (7 ATS + 22 مصممًا + 21 إنفوجرافيك) و8 قوالب ملف إنجاز، مع معاينة واختيار بضغطة.</p><span class="tag">58 قالبًا</span></div>
       <div class="help-card"><b>السيرة الذاتية ATS</b><p>مساحة مستقلة لنسخة نظيفة أحادية العمود تُبنى من بياناتك، مع درجة جاهزية وقائمة تحقق وتحليل توافق مع الوظيفة.</p><span class="tag">7 قوالب ATS</span></div>
-      <div class="help-card"><b>ملف إنجاز المعلم</b><p>ملف مهني كامل: 18 قسمًا جاهزًا، 8 تصاميم غلاف، وخطتان فرديتان (علاجية وإثرائية).</p><span class="tag">18 قسمًا + خطتان</span></div>
-      <div class="help-card"><b>مكتبة الشواهد والتقارير الجاهزة</b><p>تبويب مستقل يضم 18 نموذجًا في 7 تصنيفات، يمكن إضافتها مباشرة إلى ملف الإنجاز.</p><span class="tag">18 نموذجًا</span></div>
+      <div class="help-card"><b>ملف إنجاز المعلم</b><p>ملف مهني كامل: 18 قسمًا جاهزًا، ومكتبة نصوص من 18 نموذج شاهد، و8 تصاميم غلاف، وخطتان فرديتان (علاجية وإثرائية).</p><span class="tag">18 قسمًا + خطتان</span></div>
+      <div class="help-card"><b>مكتبة الشواهد والتقارير الجاهزة</b><p>تبويب مستقل لتوليد ملحق شواهد، وأغلفة، وفهرس، وفواصل، وتقارير جاهزة. تتكرر بيانات إدارة التعليم والمنطقة أعلى كل صفحة، ثم تحمّل النموذج PDF أو HTML مباشرة دون ربطه بملف الإنجاز.</p><span class="tag">8 نماذج</span></div>
       <div class="help-card"><b>عمل سيرة ذاتية إنفوجرافيك</b><p>نموذج البيانات الكامل مع معاينة حية، وأدوات القالب واللون والترجمة والثنائي اللغة والتصدير.</p><span class="tag">تحرير مباشر</span></div>
       <div class="help-card"><b>مصادر التطوير</b><p>صفحة شفافة توثّق المشاريع مفتوحة المصدر وقوالب Canva المرجعية وسياسة الإسناد.</p><span class="tag">إسناد وترخيص</span></div>
       <div class="help-card"><b>سيرتي المحفوظة</b><p>ملخص آخر حفظ، ومتابعة التحرير، وتنزيل نسخة JSON احتياطية من كل بياناتك.</p><span class="tag">حفظ محلي</span></div>
@@ -1007,7 +1057,7 @@ body[data-tab=sources] #pages,body[data-tab=sources] #form,body[data-tab=sources
       <li><b>صور الشواهد:</b> أضف حتى 10 صور لكل قسم؛ تُضغط تلقائيًا وتظهر داخل الصفحة.</li>
      </ul>
      <div class="help-cards">
-      <div class="help-card"><b>مكتبة الشواهد</b><p>18 نموذجًا جاهزًا في 7 تصنيفات (خطط ودروس، شواهد صفية، أنشطة ومبادرات، تقويم ونتائج، تطوير مهني، تواصل وإرشاد، تقارير إدارية). اعرض النموذج ثم أضفه لقسم موجود أو كقسم جديد.</p></div>
+      <div class="help-card"><b>مكتبة الشواهد النصية</b><p>18 نموذجًا جاهزًا في 7 تصنيفات (خطط ودروس، شواهد صفية، أنشطة ومبادرات، تقويم ونتائج، تطوير مهني، تواصل وإرشاد، تقارير إدارية). اعرض النموذج ثم أضفه لقسم موجود أو كقسم جديد داخل ملف الإنجاز.</p></div>
       <div class="help-card"><b>أقسام مخصصة</b><p>أضف قسمًا بعنوانك الخاص، واحذفه متى شئت. يظهر في المعاينة والفهرس والتصدير.</p></div>
       <div class="help-card"><b>الفهرس والسيرة</b><p>صفحة الفهرس تُبنى تلقائيًا، وصفحة «السيرة الذاتية للمعلم» تُعبأ من بيانات تبويب «عمل سيرة ذاتية إنفوجرافيك».</p></div>
       <div class="help-card"><b>الإخراج</b><p>معاينة كاملة، طباعة/PDF، أو ملف HTML واحد قابل للمشاركة.</p></div>
@@ -2254,8 +2304,8 @@ function openEvidence(item){
 }
 function portfolioEvidenceLibrary(){
  const wrap=h("div",{class:"teacher-section ev-lib"});
- wrap.append(h("h3",{},"مكتبة الشواهد والتقارير الجاهزة"),
-  h("p",{class:"hint"},"نماذج جاهزة للخطط والتقارير والشواهد. اعرض النموذج، عدّل ما يلزم بعد إضافته، ثم أرفق صور الشواهد من قسمه."));
+ wrap.append(h("h3",{},"مكتبة الشواهد النصية لملف الإنجاز"),
+  h("p",{class:"hint"},"نماذج نصية جاهزة للخطط والتقارير والشواهد داخل ملف إنجازك. اعرض النموذج، أضفه إلى قسم موجود أو كقسم جديد، ثم أرفق صور الشواهد من القسم."));
  let cat="all";
  const chips=h("div",{class:"ev-lib-cats"}),grid=h("div",{class:"ev-grid"});
  const cats=["all",...[...new Set(EVIDENCE_LIB.map(x=>x.cat))]];
@@ -2521,7 +2571,7 @@ function teacherFormOriginal(){
  const roleBox=h("div",{class:"teacher-role"},h("div",{style:"grid-column:1/-1"},h("label",{},"المسمى الوظيفي / الدور (اكتبه بحرية)"),role,h("p",{class:"hint",style:"margin:4px 0 0"},"لا يوجد اختيار جاهز بعد اليوم؛ اكتب معلم، معلمة، إداري، مدير، وكيل، مشرف، أو أي مسمى يناسبك.")));
  const meta=[["school","اسم المدرسة / جهة العمل"],["subject","التخصص / الإدارة"],["stage","المرحلة / نطاق العمل"],["year","العام الدراسي / فترة الإنجاز"],["manager","اسم المدير / المسؤول"],["supervisor","اسم المشرف / المسؤول المباشر"]];
  const g=h("div",{class:"g2"});meta.forEach(([k,l])=>g.append(field(l,D.teacher[k],v=>{D.teacher[k]=v;save();renderCVDebounced()},false)));
- fields.append(portfolioDesignCard(),roleBox,g,portfolioPlansCard());
+ fields.append(portfolioDesignCard(),roleBox,g,portfolioPlansCard(),portfolioEvidenceLibrary());
  // Cover portrait/image upload
  const coverInput=h("input",{type:"file",accept:"image/*",style:"margin:6px 0"});
  coverInput.onchange=async()=>{try{const data=await compressPortfolioImage(coverInput.files[0]);D.teacher.images.cover=[data];save();renderTeacherPreview();buildForm()}catch(e){alert("تعذر تحميل الصورة. استخدم صورة أقل من 12MB.")}};
@@ -2867,7 +2917,367 @@ function applyWorkspaceTab(){
 }
 function escapeHTML(x){return String(x||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function templateName(id){for(const g of TPLS){for(const x of g[1])if(x.split(":")[0]===id)return x.split(":").slice(1).join(":")}return id}
-function renderEvidencePanel(){const m=$("evidence-mount");if(!m||m.dataset.ready)return;m.append(portfolioEvidenceLibrary());m.dataset.ready="1"}
+/* ===== Evidence / reports generator (standalone; never writes to the portfolio) ===== */
+const EVD_KEY="qalat_evidence_v1";
+const EVD_TPLS=[
+ {id:"appendix",ico:"📎",name:"ملحق شواهد",desc:"غلاف + شواهد إضافية",intro:true,add:true},
+ {id:"cover",ico:"📄",name:"غلاف تقرير",desc:"غلاف عمودي فاخر"},
+ {id:"cover-land",ico:"🗂️",name:"غلاف أفقي",desc:"غلاف بالعرض"},
+ {id:"subcover",ico:"📑",name:"غلاف فرعي",desc:"صفحة داخلية مبسطة"},
+ {id:"index",ico:"🔖",name:"فهرس",desc:"فهرس قابل للطباعة",add:true},
+ {id:"divider",ico:"✂️",name:"فواصل",desc:"فواصل أقسام",add:true},
+ {id:"report",ico:"📊",name:"تقرير برنامج",desc:"تقرير تنفيذ مع شواهد",intro:true,add:true,rep:true},
+ {id:"strategy",ico:"🎯",name:"تقرير استراتيجية",desc:"تقرير تنفيذ استراتيجية",intro:true,add:true,rep:true}
+];
+const EVD_DOC_CSS=`
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#e9e4d8}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;color:#24312b;padding:18px 10px}
+.evd-doc{display:flex;flex-direction:column;align-items:center;gap:18px}
+.evd-page{position:relative;width:794px;min-height:1123px;background:#fffdf8;padding:52px 50px 44px;box-shadow:0 10px 28px #0003}
+.evd-page:before{content:"";position:absolute;inset:18px;border:2px solid #b08a3e;pointer-events:none}
+.evd-page:after{content:"";position:absolute;inset:24px;border:1px solid rgba(31,95,70,.22);pointer-events:none}
+.evd-inner{position:relative;z-index:1;display:flex;flex-direction:column;min-height:1027px;gap:8px}
+.evd-moe{text-align:center;font-size:11px;letter-spacing:.8px;color:#8a6d2f;font-weight:800}
+.evd-rep{text-align:center;margin:7px 0 14px;line-height:1.65}
+.evd-rep-main{font-size:19px;font-weight:800;color:#1f5f46}
+.evd-rep-sub{font-size:12.5px;color:#5f6f66}
+.evd-rep-mini{font-size:9.5px;font-weight:800;color:#a17f37;letter-spacing:.2px;text-align:center;margin-bottom:3px}
+.evd-emblem{width:76px;height:76px;border-radius:50%;margin:0 auto 7px;border:2px solid #b08a3e;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#1f5f46;font-weight:900;font-size:10px;line-height:1.3;background:radial-gradient(circle at 50% 35%,#fff 0,#fbf6e9 70%)}
+.evd-emblem b{font-size:15px;color:#b08a3e}
+.evd-cover-inner{justify-content:space-between}
+.evd-cover-mid{text-align:center;padding:22px 0 8px}
+.evd-cover-kicker{display:inline-block;padding:4px 18px;border:1px solid #b08a3e;border-radius:999px;color:#8a6d2f;font-size:12px;font-weight:800;letter-spacing:1px;background:#fbf6e9}
+.evd-cover-title{font-size:37px;line-height:1.35;color:#1f5f46;margin:16px 0 6px;font-weight:900}
+.evd-cover-rule{display:flex;align-items:center;justify-content:center;gap:10px;color:#b08a3e;margin:10px 0}
+.evd-cover-rule i{display:block;width:110px;height:1px;background:linear-gradient(90deg,transparent,#b08a3e)}
+.evd-cover-rule i:last-child{background:linear-gradient(90deg,#b08a3e,transparent)}
+.evd-cover-sub{font-size:16px;color:#5f6f66;margin:0}
+.evd-cover-meta{display:grid;gap:8px;margin:18px auto 0;max-width:560px;width:100%}
+.evd-meta-row{display:grid;grid-template-columns:120px 1fr;gap:10px;align-items:baseline;border-bottom:1px dashed #d8c9a5;padding-bottom:5px;font-size:13px}
+.evd-meta-row span{color:#8a6d2f;font-weight:800}
+.evd-meta-row b{font-weight:600;color:#2b3a33}
+.evd-cover-foot{text-align:center;font-size:11.5px;color:#7a7363;line-height:1.7;border-top:1px solid #e6dcc3;padding-top:9px}
+.evd-title{font-size:24px;color:#1f5f46;margin:4px 0 10px;font-weight:900;line-height:1.4}
+.evd-title-lg{font-size:29px;text-align:center;margin:6px 0 14px}
+.evd-desc{font-size:13.5px;line-height:1.9;color:#35473e;margin:0}
+.evd-blank{color:#9a9384;font-weight:400}
+.evd-phrase{margin:11px 0}
+.evd-phrase-t{font-size:15px;font-weight:800;color:#1f5f46;margin-bottom:2px}
+.evd-phrase-b{font-size:13px;line-height:1.9;color:#35473e}
+.evd-evi-head{display:flex;align-items:flex-start;gap:14px;margin:2px 0 8px}
+.evd-num{flex:none;width:52px;height:52px;border-radius:14px;background:#1f5f46;color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:900}
+.evd-img{margin:12px 0 0;border:1px solid #d8c9a5;background:#fff;padding:8px;display:flex;align-items:center;justify-content:center;min-height:430px}
+.evd-img img{max-width:100%;max-height:560px;object-fit:contain}
+.evd-img-empty{display:flex;flex-direction:column;align-items:center;gap:6px;color:#a8a08d;border:2px dashed #d8c9a5;width:100%;height:410px;justify-content:center;background:repeating-linear-gradient(45deg,#fbf8f0,#fbf8f0 12px,#f6f1e4 12px,#f6f1e4 24px)}
+.evd-img-empty span{font-size:44px;color:#c9b784}
+.evd-img-empty b{font-size:14px;color:#8a7c5e}
+.evd-img-empty small{font-size:11px}
+.evd-pagefoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;border-top:1px solid #e6dcc3;padding-top:8px;font-size:10.5px;color:#7a7363}
+.evd-pg{font-weight:800;color:#8a6d2f}
+.evd-table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:12.5px}
+.evd-table th,.evd-table td{border:1px solid #d8c9a5;padding:7px 9px;text-align:right}
+.evd-table th{background:#f4eeda;color:#6d5723;font-weight:800;width:120px}
+.evd-thumb{display:block;max-width:100%;max-height:220px;object-fit:contain;border:1px solid #d8c9a5;padding:4px;margin-top:6px;background:#fff}
+.evd-sign{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px;font-size:11.5px}
+.evd-sign div{border-top:1px solid #b08a3e;padding-top:6px;text-align:center;color:#5f6f66}
+.evd-sign b{display:block;color:#24312b;margin-top:2px;min-height:15px}
+.evd-index{list-style:none;margin:8px 0 0;padding:0}
+.evd-index li{display:flex;align-items:baseline;gap:8px;font-size:14px;padding:8px 2px;border-bottom:1px dotted #d8c9a5}
+.evd-index .n{color:#b08a3e;font-weight:900;min-width:24px}
+.evd-index .t{color:#2b3a33}
+.evd-index .d{flex:1;border-bottom:1px dotted #cdbf9d;transform:translateY(-3px)}
+.evd-index .p{color:#8a6d2f;font-weight:800}
+.evd-divider-inner{justify-content:center;align-items:center;text-align:center}
+.evd-divider-num{font-size:96px;font-weight:900;color:#e9ddbf;line-height:1}
+.evd-divider-title{font-size:30px;font-weight:900;color:#1f5f46;margin:10px 0}
+.evd-divider-sub{font-size:13px;color:#7a7363}
+.evd-subcover{justify-content:center}
+.evd-body{justify-content:flex-start}
+.evd-bar{position:fixed;inset-block-start:14px;inset-inline-end:14px;z-index:99;background:#fff;border:1px solid #d8c9a5;border-radius:14px;padding:8px 10px;box-shadow:0 8px 24px #0002}
+.evd-bar button{font:inherit;font-weight:800;background:#1f5f46;color:#fff;border:0;border-radius:10px;padding:8px 14px;cursor:pointer}
+@media print{
+ body{background:#fff;padding:0}
+ .evd-doc{gap:0}
+ .evd-page{box-shadow:none;margin:0;break-after:page;page-break-after:always;width:210mm;min-height:297mm}
+ .evd-page:last-child{break-after:auto;page-break-after:auto}
+ .evd-page.evd-land{width:297mm;min-height:210mm}
+ .evd-land .evd-inner{min-height:700px}
+ .evd-bar{display:none!important}
+}
+`;
+let EVD=null,evdBuilt=false,evdLoaded=false,evdTimer=0,evdResizeWired=false;
+function evdDefault(){return {
+ tpl:"appendix",edu:"الإدارة العامة للتعليم",region:"",office:"",
+ title:"",subtitle:"شواهد إضافية لأي تقرير",name:"",school:"",subject:"",stage:"",
+ year:"",date:"",twitter:"",intro:"",goals:"",steps:"",results:"",recs:"",
+ additions:[
+  {title:"الشاهد الأول",desc:"",img:""},
+  {title:"الشاهد الثاني",desc:"",img:""},
+  {title:"الشاهد الثالث",desc:"",img:""}
+ ]
+}}
+function evdLoad(){
+ if(evdLoaded)return;evdLoaded=true;
+ try{const raw=localStorage.getItem(EVD_KEY);if(raw){const p=JSON.parse(raw),d=evdDefault();EVD=Object.assign(d,p||{})}}catch(e){}
+ if(!EVD)EVD=evdDefault();
+ EVD.additions=(Array.isArray(EVD.additions)?EVD.additions:[]).filter(a=>a&&typeof a==="object").map(a=>({title:String(a.title||""),desc:String(a.desc||""),img:String(a.img||"")}));
+}
+function evdSave(){try{localStorage.setItem(EVD_KEY,JSON.stringify(EVD))}catch(e){toast("تعذّر حفظ مسودة الشواهد محليًا (قد تكون الصور كبيرة الحجم)")}}
+function evdEsc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function evdVal(v,ph){const s=String(v==null?"":v).trim();return s?evdEsc(s).replace(/\n/g,"<br>"):'<span class="evd-blank">'+evdEsc(ph||"…………………………………………")+'</span>'}
+function evdTplMeta(){return EVD_TPLS.find(x=>x.id===EVD.tpl)||EVD_TPLS[0]}
+function evdFileName(){const t=String(EVD.title||"").trim()||evdTplMeta().name;return t.replace(/[\\/:*?"<>|]+/g," ").replace(/\s+/g," ").trim()||"نموذج جاهز"}
+function evdRepMini(){
+ const bits=[];
+ if((EVD.edu||"").trim())bits.push(EVD.edu.trim());
+ if((EVD.region||"").trim())bits.push("بمنطقة "+EVD.region.trim());
+ if((EVD.office||"").trim())bits.push("مكتب التعليم "+EVD.office.trim());
+ return bits.length?'<div class="evd-rep-mini">'+evdEsc(bits.join(" · "))+'</div>':"";
+}
+function evdRepFull(){
+ const edu=(EVD.edu||"").trim()||"الإدارة العامة للتعليم",bits=[];
+ if((EVD.region||"").trim())bits.push("بمنطقة "+EVD.region.trim());
+ if((EVD.office||"").trim())bits.push("مكتب التعليم "+EVD.office.trim());
+ const sub=bits.length?evdEsc(bits.join(" · ")):'<span class="evd-blank">بمنطقة …………………… · مكتب التعليم ……………………</span>';
+ return '<div class="evd-moe">المملكة العربية السعودية — وزارة التعليم</div><div class="evd-rep"><div class="evd-rep-main">'+evdEsc(edu)+'</div><div class="evd-rep-sub">'+sub+'</div></div>';
+}
+function evdPhrase(title,body){return '<div class="evd-phrase">'+evdRepMini()+(title?'<div class="evd-phrase-t">'+evdEsc(title)+'</div>':'')+(body?'<div class="evd-phrase-b">'+body+'</div>':'')+'</div>'}
+function evdMetaRow(label,val,ph){return '<div class="evd-meta-row"><span>'+evdEsc(label)+'</span><b>'+evdVal(val,ph)+'</b></div>'}
+function evdPage(inner,cls,innerCls){return '<article class="evd-page '+(cls||"")+'"><div class="evd-inner '+(innerCls||"")+'">'+inner+'</div></article>'}
+function evdPageFoot(n,total){
+ const left=EVD.twitter?('حساب تويتر: '+evdEsc(EVD.twitter)):"";
+ const right=n&&total?(String(n).padStart(2,"0")+' / '+String(total).padStart(2,"0")):"";
+ return '<div class="evd-pagefoot"><span>'+left+'</span><span class="evd-pg">'+right+'</span></div>';
+}
+function evdCoverPage(kicker,land){
+ const title=String(EVD.title||"").trim()||(EVD.tpl==="appendix"?"ملحق شواهد":"عنوان التقرير");
+ const sub=String(EVD.subtitle||"").trim()||(EVD.tpl==="appendix"?"شواهد إضافية لأي تقرير":"غلاف جاهز للطباعة");
+ const top='<div><div class="evd-emblem"><b>✦</b>وزارة التعليم</div>'+evdRepFull()+'</div>';
+ const mid='<div class="evd-cover-mid">'+evdRepMini()+'<div class="evd-cover-kicker">'+evdEsc(kicker)+'</div><h1 class="evd-cover-title">'+evdVal(title,"عنوان التقرير")+'</h1><div class="evd-cover-rule"><i></i><span>✦</span><i></i></div><p class="evd-cover-sub">'+evdVal(sub,"وصف مختصر")+'</p></div>';
+ const bottom='<div><div class="evd-cover-meta">'+evdMetaRow("إعداد",EVD.name,"اسم المعلم / المعلمة")+evdMetaRow("المدرسة",EVD.school,"اسم المدرسة")+evdMetaRow("العام الدراسي",EVD.year,"1447 هـ")+evdMetaRow("التاريخ",EVD.date,"…/…/…")+'</div><div class="evd-cover-foot">'+evdRepMini()+'</div></div>';
+ return evdPage(top+mid+bottom,"evd-cover"+(land?" evd-land":""),"evd-cover-inner");
+}
+function evdEvidencePage(a,i,total){
+ const num=String(i+1).padStart(2,"0");
+ const desc=String(a.desc||"").trim();
+ const head='<div class="evd-evi-head"><div class="evd-num">'+num+'</div><div style="flex:1;min-width:0">'+evdRepMini()+'<h2 class="evd-title" style="margin:0">'+evdVal(a.title,"عنوان الشاهد")+'</h2></div></div>';
+ const body=desc?evdPhrase("",evdEsc(desc).replace(/\n/g,"<br>")):'';
+ const img=a.img?'<figure class="evd-img"><img src="'+a.img+'" alt="شاهد مصور"></figure>':'<figure class="evd-img"><div class="evd-img-empty"><span>▧</span><b>مساحة صورة الشاهد</b><small>أضف صورة الشاهد من المحرر لتظهر هنا</small></div></figure>';
+ return evdPage(evdRepFull()+head+body+img+evdPageFoot(i+1,total),"evd-evidence","evd-body");
+}
+function evdIndexPage(){
+ const items=[];
+ if(String(EVD.intro||"").trim())items.push("تمهيد");
+ EVD.additions.forEach((a,i)=>{if((a.title||"").trim()||(a.desc||"").trim()||a.img)items.push((a.title||"").trim()||("شاهد "+(i+1)))});
+ const list=items.length?items.map((t,i)=>'<li><span class="n">'+String(i+1).padStart(2,"0")+'</span><span class="t">'+evdEsc(t)+'</span><span class="d"></span><span class="p">'+String(i+3)+'</span></li>').join(""):'<li><span class="t">أضف الشواهد من المحرر لتظهر في الفهرس.</span></li>';
+ return evdPage(evdRepFull()+'<h1 class="evd-title evd-title-lg">الفهرس</h1>'+evdRepMini()+'<ol class="evd-index">'+list+'</ol>'+evdPageFoot(1,1),"","evd-body");
+}
+function evdDividerPages(){
+ let list=EVD.additions.filter(a=>a&&((a.title||"").trim()||(a.desc||"").trim()||a.img));
+ if(!list.length)list=[{title:"قسم جديد",desc:""}];
+ return list.map((a,i)=>evdPage(evdRepFull()+'<div class="evd-divider-num">'+String(i+1).padStart(2,"0")+'</div>'+evdRepMini()+'<h1 class="evd-divider-title">'+evdVal(a.title,"عنوان القسم")+'</h1><p class="evd-divider-sub">'+evdVal(a.desc,"وصف الفاصل")+'</p>',"","evd-divider-inner"));
+}
+function evdSubcoverPage(){
+ return evdPage(evdRepFull()+'<h1 class="evd-title evd-title-lg">'+evdVal(EVD.title,"عنوان التقرير")+'</h1><p class="evd-cover-sub">'+evdVal(EVD.subtitle,"غلاف فرعي داخلي")+'</p><div class="evd-cover-meta">'+evdMetaRow("إعداد",EVD.name,"اسم المعلم / المعلمة")+evdMetaRow("المدرسة",EVD.school,"اسم المدرسة")+evdMetaRow("العام الدراسي",EVD.year,"1447 هـ")+evdMetaRow("التاريخ",EVD.date,"…/…/…")+'</div><div style="margin-top:auto">'+evdPageFoot(1,1)+'</div>',"","evd-subcover");
+}
+function evdReportPages(){
+ const strategy=EVD.tpl==="strategy";
+ const title=String(EVD.title||"").trim()||(strategy?"تقرير تنفيذ استراتيجية":"تقرير تنفيذ برنامج");
+ const table='<table class="evd-table"><tbody><tr><th>المادة / التخصص</th><td>'+evdVal(EVD.subject,"…………")+'</td><th>الصف / المرحلة</th><td>'+evdVal(EVD.stage,"…………")+'</td></tr><tr><th>الفترة / العام</th><td>'+evdVal(EVD.year,"…………")+'</td><th>التاريخ</th><td>'+evdVal(EVD.date,"…………")+'</td></tr><tr><th>إعداد</th><td>'+evdVal(EVD.name,"…………")+'</td><th>المدرسة</th><td>'+evdVal(EVD.school,"…………")+'</td></tr></tbody></table>';
+ const page1=evdPage(evdRepFull()+'<h1 class="evd-title evd-title-lg">'+evdVal(title,"عنوان التقرير")+'</h1>'+table+
+  evdPhrase("المقدمة / التمهيد",evdVal(EVD.intro,"اكتب مقدمة موجزة عن التقرير..."))+
+  evdPhrase(strategy?"أهداف الاستراتيجية":"أهداف البرنامج",evdVal(EVD.goals,"اكتب أهداف البرنامج أو الاستراتيجية..."))+
+  evdPhrase(strategy?"خطوات تنفيذ الاستراتيجية":"آلية تنفيذ البرنامج",evdVal(EVD.steps,"اكتب خطوات التنفيذ..."))+
+  evdPageFoot(1,2),"","evd-body");
+ const evList=EVD.additions.filter(a=>a&&((a.title||"").trim()||(a.desc||"").trim()||a.img));
+ const evHtml=evList.length?evList.map((a,i)=>'<div class="evd-phrase">'+evdRepMini()+'<div class="evd-phrase-t">'+String(i+1)+'. '+evdVal(a.title,"شاهد")+'</div>'+(String(a.desc||"").trim()?'<div class="evd-phrase-b">'+evdEsc(a.desc).replace(/\n/g,"<br>")+'</div>':'')+(a.img?'<img class="evd-thumb" src="'+a.img+'" alt="شاهد">':'')+'</div>').join(""):'<p class="evd-desc"><span class="evd-blank">…………………………………………</span></p>';
+ const signs='<div class="evd-sign"><div>المعلم / المعلمة<b>'+evdVal(EVD.name,"&nbsp;")+'</b></div><div>مدير المدرسة<b>&nbsp;</b></div><div>المشرف / المشرفة<b>&nbsp;</b></div></div>';
+ const page2=evdPage(evdRepFull()+
+  evdPhrase("النتائج والأثر",evdVal(EVD.results,"اكتب النتائج والأثر..."))+
+  evdPhrase("التوصيات",evdVal(EVD.recs,"اكتب التوصيات..."))+
+  '<h2 class="evd-title" style="font-size:19px;margin-top:14px">الشواهد والتوثيق</h2>'+evHtml+signs+
+  evdPageFoot(2,2),"","evd-body");
+ return [page1,page2];
+}
+function evdPagesHTML(){
+ if(EVD.tpl==="cover")return evdCoverPage("غلاف تقرير",false);
+ if(EVD.tpl==="cover-land")return evdCoverPage("غلاف تقرير — عرضي",true);
+ if(EVD.tpl==="subcover")return evdSubcoverPage();
+ if(EVD.tpl==="index")return evdIndexPage();
+ if(EVD.tpl==="divider")return evdDividerPages().join("");
+ if(EVD.tpl==="report"||EVD.tpl==="strategy")return evdReportPages().join("");
+ const out=[evdCoverPage("ملف توثيق تعليمي",false)];
+ const intro=String(EVD.intro||"").trim();
+ if(intro)out.push(evdPage(evdRepFull()+evdPhrase("تمهيد",evdEsc(intro).replace(/\n/g,"<br>"))+evdPageFoot(1,1),"","evd-body"));
+ const list=EVD.additions.filter(a=>a&&((a.title||"").trim()||(a.desc||"").trim()||a.img));
+ const total=list.length||1;
+ if(!list.length)out.push(evdPage(evdRepFull()+'<h2 class="evd-title">الشواهد الإضافية</h2><p class="evd-desc">أضف شاهدًا واحدًا على الأقل من المحرر ليظهر في الملحق.</p>'+evdPageFoot(1,1),"","evd-body"));
+ list.forEach((a,i)=>out.push(evdEvidencePage(a,i,total)));
+ return out.join("");
+}
+function evdDocHTML(withBar){
+ const land=EVD.tpl==="cover-land";
+ const css=EVD_DOC_CSS+(land?"@page{size:A4 landscape}.evd-page.evd-land{width:1123px;min-height:794px}.evd-land .evd-inner{min-height:700px}":"");
+ return '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+evdEsc(evdFileName())+'</title><style>'+css+'</style></head><body><div class="evd-doc">'+evdPagesHTML()+'</div>'+(withBar?'<div class="evd-bar"><button type="button" onclick="window.print()">🖨️ طباعة / حفظ PDF</button></div>':'')+'</body></html>';
+}
+function evdRenderPreview(){
+ const f=$("evd-frame");if(!f)return;
+ f.onload=()=>evdFitFrame();
+ f.srcdoc=evdDocHTML(false);
+}
+function evdFitFrame(){
+ const f=$("evd-frame"),box=$("evd-frame-box");if(!f||!box)return;
+ try{
+  const d=f.contentDocument;if(!d||!d.body)return;
+  const page=d.querySelector(".evd-page");
+  const pw=page?Math.round(page.getBoundingClientRect().width)||794:794;
+  const w=box.clientWidth||794;
+  const scale=Math.min(1,w/pw);
+  f.style.width=pw+"px";
+  f.style.transform="translateX(-50%) scale("+scale+")";
+  const h=Math.max(320,d.documentElement.scrollHeight);
+  f.style.height=h+"px";
+  box.style.height=Math.max(320,Math.round(h*scale))+"px";
+ }catch(e){}
+}
+function evdQueuePreview(){clearTimeout(evdTimer);evdTimer=setTimeout(evdRenderPreview,180)}
+function evdTrack(){try{window.SiteStats&&SiteStats.trackEvent("evidence")}catch(e){}}
+function evdPrint(){
+ const html=evdDocHTML(false);
+ const w=window.open("","_blank");
+ if(!w){toast("اسمح بالنوافذ المنبثقة للطباعة، أو استخدم «تنزيل HTML».");return}
+ try{w.document.open();w.document.write(html);w.document.close();w.document.title=evdFileName();}catch(e){}
+ setTimeout(()=>{try{w.focus();w.print()}catch(e){}},450);
+ evdTrack();toast("من نافذة الطباعة اختر «حفظ كـ PDF»");
+}
+function evdDownloadHTML(){
+ const blob=new Blob(["\ufeff",evdDocHTML(true)],{type:"text/html;charset=utf-8"});
+ const a=h("a",{href:URL.createObjectURL(blob),download:evdFileName()+" - "+evdTplMeta().name+".html"});
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+ evdTrack();toast("تم تنزيل النموذج كملف HTML جاهز للطباعة");
+}
+function evdDownloadJSON(){
+ const blob=new Blob([JSON.stringify(EVD,null,2)],{type:"application/json;charset=utf-8"});
+ const a=h("a",{href:URL.createObjectURL(blob),download:evdFileName()+" - بيانات الشواهد.json"});
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+ toast("تم تنزيل بيانات النموذج بصيغة JSON");
+}
+function evdApplyTplUI(){
+ const meta=evdTplMeta(),rep=!!meta.rep,intro=!!meta.intro,add=!!meta.add;
+ document.querySelectorAll(".evd-tpl").forEach(b=>b.classList.toggle("on",b.dataset.tpl===EVD.tpl));
+ const m=$("evidence-mount");if(!m)return;
+ m.querySelectorAll("[data-evd]").forEach(el=>{
+  const g=el.dataset.evd;
+  el.hidden=g==="report"?!rep:g==="intro"?!intro:g==="additions"?!add:false;
+ });
+}
+function evdAddEntry(){
+ EVD.additions.push({title:"شاهد "+(EVD.additions.length+1),desc:"",img:""});
+ evdSave();evdRenderAdditions();evdRenderPreview();
+}
+function evdMove(i,dir){
+ const j=i+dir;if(j<0||j>=EVD.additions.length)return;
+ const t=EVD.additions[i];EVD.additions[i]=EVD.additions[j];EVD.additions[j]=t;
+ evdSave();evdRenderAdditions();evdRenderPreview();
+}
+function evdRemove(i){
+ if(!confirm("حذف هذا الشاهد من النموذج؟"))return;
+ EVD.additions.splice(i,1);evdSave();evdRenderAdditions();evdRenderPreview();
+}
+function evdRenderAdditions(){
+ const list=$("evd-add-list");if(!list)return;list.replaceChildren();
+ if(!EVD.additions.length){list.append(h("p",{class:"evd-sub",style:"margin:0"},"لا توجد شواهد بعد. أضف شاهدًا لعرضه في النموذج."))}
+ EVD.additions.forEach((a,i)=>{
+  const head=h("div",{class:"evd-add-head"},h("b",{},"شاهد "+(i+1)),
+   h("button",{type:"button",title:"تحريك لأعلى",onclick:()=>evdMove(i,-1)},"↑"),
+   h("button",{type:"button",title:"تحريك لأسفل",onclick:()=>evdMove(i,1)},"↓"),
+   h("button",{type:"button",onclick:()=>evdRemove(i)},"حذف"));
+  const ti=h("input",{type:"text",placeholder:"عنوان الشاهد"});ti.value=a.title||"";
+  ti.addEventListener("input",()=>{a.title=ti.value;evdSave();evdQueuePreview()});
+  const de=h("textarea",{placeholder:"وصف أو نص الشاهد (اختياري)"});de.value=a.desc||"";
+  de.addEventListener("input",()=>{a.desc=de.value;evdSave();evdQueuePreview()});
+  const file=h("input",{type:"file",accept:"image/*"});
+  file.onchange=async()=>{if(!file.files||!file.files[0])return;try{a.img=await compressPortfolioImage(file.files[0],1400,.72);evdSave();evdRenderAdditions();evdRenderPreview();toast("تمت إضافة صورة الشاهد")}catch(e){alert("تعذر تحميل الصورة. استخدم صورة أقل من 12MB.")}};
+  const row=h("div",{class:"evd-photo-row"},h("label",{},a.img?"تغيير الصورة":"＋ صورة الشاهد",file));
+  if(a.img)row.append(h("img",{src:a.img,alt:"صورة الشاهد"}),h("button",{type:"button",onclick:()=>{a.img="";evdSave();evdRenderAdditions();evdRenderPreview()}},"إزالة الصورة"));
+  list.append(h("div",{class:"evd-add"},head,ti,de,row));
+ });
+}
+function evdInput(key,label,ph,group,full){
+ const i=h("input",{type:"text",placeholder:ph||""});i.value=EVD[key]||"";i.dataset.key=key;
+ i.addEventListener("input",()=>{EVD[key]=i.value;evdSave();evdQueuePreview()});
+ const w=h("div",{class:full?"full":""});if(group)w.dataset.evd=group;
+ w.append(h("label",{},label),i);return w;
+}
+function evdTextarea(key,label,ph,rows,group,full){
+ const t=h("textarea",{placeholder:ph||"",rows:String(rows||3)});t.value=EVD[key]||"";t.dataset.key=key;
+ t.addEventListener("input",()=>{EVD[key]=t.value;evdSave();evdQueuePreview()});
+ const w=h("div",{class:full?"full":""});if(group)w.dataset.evd=group;
+ w.append(h("label",{},label),t);return w;
+}
+function evdReset(){
+ if(!confirm("استعادة القيم الافتراضية لكل الحقول والشواهد؟"))return;
+ const tpl=EVD.tpl;EVD=evdDefault();EVD.tpl=tpl;evdSave();
+ const m=$("evidence-mount");if(!m)return;
+ evdBuilt=false;m.replaceChildren();evdBuild(m);evdApplyTplUI();evdRenderAdditions();evdRenderPreview();
+}
+function evdBuild(m){
+ const hero=h("div",{class:"evd-hero"},
+  h("span",{class:"eyebrow"},"نماذج وتقارير توثيق"),
+  h("h2",{},"مكتبة الشواهد والتقارير الجاهزة"),
+  h("p",{},"أنشئ ملحق شواهد أو غلافًا أو فهرسًا أو تقريرًا جاهزًا، ثم حمّله PDF أو HTML مباشرة. تتكرر بيانات «إدارة التعليم» و«المنطقة» و«مكتب التعليم» أعلى كل صفحة وكل عبارة مكتوبة، وتُحفظ مسودتك في متصفحك فقط. هذا التبويب مستقل تمامًا عن ملف إنجاز المعلم."),
+  h("div",{class:"evd-chips"},h("span",{},"8 نماذج جاهزة"),h("span",{},"غلاف + إضافات"),h("span",{},"تكرار تلقائي لبيانات الإدارة"),h("span",{},"تصدير مباشر")));
+ const grid=h("div",{class:"evd-tpl-grid"});
+ EVD_TPLS.forEach(t=>{
+  const b=h("button",{type:"button",class:"evd-tpl","data-tpl":t.id},h("i",{},t.ico),h("b",{},t.name),h("span",{},t.desc));
+  b.addEventListener("click",()=>{EVD.tpl=t.id;evdSave();evdApplyTplUI();evdRenderPreview()});
+  grid.append(b);
+ });
+ const fields=h("div",{class:"evd-fields"},
+  evdInput("edu","إدارة التعليم","الإدارة العامة للتعليم",null,true),
+  evdInput("region","المنطقة","مثال: منطقة الرياض"),
+  evdInput("office","مكتب التعليم","مثال: مكتب التعليم بعفيف"),
+  evdInput("title","عنوان التقرير / البرنامج","عنوان النموذج",null,true),
+  evdInput("subtitle","العنوان الفرعي","شواهد إضافية لأي تقرير",null,true),
+  evdInput("name","إعداد (المعلم / المعلمة)","الاسم"),
+  evdInput("school","المدرسة / جهة العمل","اسم المدرسة"),
+  evdInput("subject","المادة / التخصص","المادة",  "report"),
+  evdInput("stage","الصف / المرحلة","الصف",  "report"),
+  evdInput("year","العام الدراسي / الفترة","1447 هـ"),
+  evdInput("date","التاريخ","…/…/…"),
+  evdInput("twitter","حساب تويتر","@account",null,true),
+  evdTextarea("intro","التمهيد / المقدمة","اكتب تمهيدًا موجزًا...",3,"intro",true),
+  evdTextarea("goals","الأهداف","اكتب أهداف البرنامج أو الاستراتيجية...",3,"report",true),
+  evdTextarea("steps","خطوات التنفيذ","اكتب خطوات أو آلية التنفيذ...",4,"report",true),
+  evdTextarea("results","النتائج والأثر","اكتب النتائج والأثر...",3,"report",true),
+  evdTextarea("recs","التوصيات","اكتب التوصيات...",3,"report",true));
+ const addBox=h("div",{});addBox.dataset.evd="additions";
+ addBox.append(h("div",{class:"evd-group-title"},"الشواهد / الإضافات"),h("button",{type:"button",class:"p",onclick:evdAddEntry},"＋ إضافة شاهد"),h("div",{class:"evd-add-list",id:"evd-add-list"}));
+ const editor=h("section",{class:"evd-card",id:"evd-editor"},
+  h("h3",{},"بيانات النموذج"),
+  h("p",{class:"evd-sub"},"اكتب مرة واحدة؛ ستظهر بيانات الإدارة والمنطقة تلقائيًا في رأس كل صفحة وأعلى كل عبارة."),
+  fields,addBox,
+  h("div",{class:"evd-actions"},
+   h("button",{type:"button",class:"p",onclick:evdPrint},"🖨️ طباعة / PDF"),
+   h("button",{type:"button",onclick:evdDownloadHTML},"تنزيل HTML"),
+   h("button",{type:"button",onclick:evdDownloadJSON},"تنزيل JSON"),
+   h("button",{type:"button",onclick:evdReset},"↺ استعادة الافتراضي")),
+  h("p",{class:"evd-privacy"},"تُعالج الصور والنصوص داخل متصفحك فقط، ولا تُرسل إلى أي خادم. الحفظ تلقائي على هذا الجهاز."));
+ const preview=h("section",{class:"evd-card evd-preview-card"},
+  h("div",{class:"evd-preview-bar"},h("b",{},"المعاينة الحية"),h("span",{},"A4 · تتحدّث تلقائيًا")),
+  h("div",{class:"evd-frame-box",id:"evd-frame-box"},h("iframe",{id:"evd-frame",title:"معاينة النموذج الجاهز"})),
+  h("p",{class:"evd-privacy"},"لطباعة ورقية دقيقة استخدم زر «طباعة / PDF» واحفظ الورقة كـ PDF."));
+ m.append(hero,grid,h("div",{class:"evd-work"},editor,preview));
+}
+function renderEvidencePanel(){
+ if(!EVD)evdLoad();
+ const m=$("evidence-mount");if(!m)return;
+ if(!evdBuilt){evdBuild(m);evdBuilt=true}
+ evdApplyTplUI();evdRenderAdditions();evdRenderPreview();
+ if(!evdResizeWired){evdResizeWired=true;window.addEventListener("resize",()=>{const p=$("evidence-panel");if(p&&!p.hidden)evdFitFrame()})}
+}
 function renderGallery(){
  const grid=$("gallery-grid");if(!grid)return;grid.replaceChildren();
  const GL={ATS:"متوافق مع ATS",Designed:"تصميم احترافي",Infographic:"إنفوجرافيك"};
